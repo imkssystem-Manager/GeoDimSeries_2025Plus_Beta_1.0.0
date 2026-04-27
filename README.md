@@ -1,0 +1,2 @@
+# GeoDimSeries_2025Plus_Beta_1.0.0
+GeoDimSeries_2025Plus_Beta
